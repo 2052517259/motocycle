@@ -45,6 +45,8 @@ h1,h2,h3,h4,.eyebrow,.nav-item,.fb-total-val,.fb-mini-stat-val,
 
 /* 按钮文字最小 12px 且加粗，缩小页面时仍清晰 */
 .btn{font-weight:700;font-size:max(12px,calc(12.5px * var(--ui-scale)))}
+/* GitHub 仓库按钮沿用截图的常规字重，不套用全局加粗 */
+.btn--repo{font-weight:600;font-size:calc(13px * var(--ui-scale));letter-spacing:0;text-transform:none}
 .btn--sm,.fb-range-btn,.fb-tab,.cat-pill,.text-link{
   font-size:max(11.5px,calc(11px * var(--ui-scale)));font-weight:600
 }

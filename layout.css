@@ -252,6 +252,8 @@ html[data-motion="reduced"] .view.is-active{animation:none}
   .hero-desc br{display:none}
   .hero-actions{gap:8px}
   .hero-actions .btn{flex:1;min-height:38px;padding:0 12px;font-size:calc(11px * var(--ui-scale))}
+  /* 「查看项目说明」独占一行，保证窄屏触摸面积与文字完整 */
+  .hero-actions .btn--repo{flex:0 0 100%;min-height:44px}
   .hero-bottom{left:18px;right:18px;bottom:22px;gap:10px}
   .wp-meta{width:100%;order:1}
   .wp-dots{order:2}

@@ -3,6 +3,9 @@ window.MOTO = window.MOTO || {};
 
 MOTO.CONFIG = {
   appName: 'MOTO // GARAGE',
+  /* 【可替换位置】仓库说明页（README）链接：首页「查看项目说明」按钮跳转目标。
+     换仓库时只需改这一行；若尚未提供，保留占位符文本即可，按钮会自动禁用并提示。 */
+  repoReadmeUrl: 'https://github.com/2052517259/motocycle#readme',
   /* 云服务公开配置：由平台下发，仅含可公开字段，无任何密钥 */
   cloud: {
     endpoint: 'https://wbapp-4ahooqceit2m0ldsodoed0.app.workbuddy.host',

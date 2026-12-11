@@ -71,9 +71,28 @@
   }
   function money0(n) { return '¥' + Math.round(Number(n)); }
 
+  /* 首页「查看项目说明」按钮：仓库地址集中在 config.repoReadmeUrl 管理。
+     若仍是占位符（未替换），禁用跳转并给出提示，不打开无效链接。 */
+  function initRepoLink() {
+    var a = M.$('#repo-readme-btn'); if (!a) return;
+    var url = (M.CONFIG && M.CONFIG.repoReadmeUrl || '').trim();
+    var placeholder = /占位|placeholder|请替换|your-repo|example\.com/i.test(url);
+    if (!url || placeholder) {
+      a.setAttribute('aria-disabled', 'true');
+      a.title = '尚未配置仓库说明页链接，请在 js/config.js 的 repoReadmeUrl 填入仓库地址';
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (M.toast) M.toast('请先在 js/config.js 配置 repoReadmeUrl');
+      });
+      return;
+    }
+    a.href = url;
+  }
+
   function boot() {
     clock(); setInterval(clock, 1000);
     homeDate(); refreshStats();
+    initRepoLink();
 
     // 首屏关键模块：壁纸、天气（首页天气卡）、PWA、导航、云同步立即初始化
     M.wallpaper.init();
