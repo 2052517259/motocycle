@@ -51,6 +51,11 @@
           if (M.cloud) M.cloud.openPanel();
           return;
         }
+        if (item.getAttribute('data-act') === 'more-migrate') {
+          close();
+          if (M.migrateUI) M.migrateUI.openPanel();
+          return;
+        }
         if (item.getAttribute('href')) close();
       });
     });

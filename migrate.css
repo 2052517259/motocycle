@@ -1,0 +1,16 @@
+/* MOTO // GARAGE — 数据迁移面板样式，跟随主题令牌 */
+.mg-section{border:1px solid var(--line);padding:14px 16px;margin-bottom:12px;background:rgba(127,127,127,.03)}
+.mg-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.mg-head .eyebrow{margin-bottom:0}
+.mg-current{font-family:var(--font-mono);font-size:calc(12px * var(--ui-scale));color:var(--text);line-height:1.7;letter-spacing:.02em}
+.mg-note{font-size:calc(11.5px * var(--ui-scale));color:var(--muted);line-height:1.8;margin:0 0 12px}
+.mg-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.mg-actions .btn{min-height:36px}
+.mg-actions .btn[disabled]{opacity:.4}
+.mg-filename{margin-top:10px;font-family:var(--font-mono);font-size:calc(10.5px * var(--ui-scale));color:var(--muted-2);overflow-wrap:anywhere}
+.mg-status{margin-top:8px;font-size:calc(11.5px * var(--ui-scale));color:var(--accent);line-height:1.7;min-height:18px}
+.mg-status.is-error{color:var(--amber, #e0a458)}
+@media (max-width:520px){
+  .mg-section{padding:12px}
+  .mg-actions .btn{flex:1 1 auto;min-width:120px}
+}

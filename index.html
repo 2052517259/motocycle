@@ -45,6 +45,7 @@
 <link rel="stylesheet" href="ride.css">
 <link rel="stylesheet" href="fuel-board.css">
 <link rel="stylesheet" href="pwa.css">
+<link rel="stylesheet" href="migrate.css">
 <link rel="stylesheet" href="legibility.css">
 <script src="config.js"></script>
 <script src="appearance.js"></script>
@@ -76,6 +77,7 @@
   <symbol id="i-pause" viewBox="0 0 24 24" data-page-node-id="H80eXC4gXiHmDlJBZ3nxFs"><path d="M8 4h3v16H8zM14 4h3v16h-3z" data-page-node-id="TCHkB5gSF22wpK8m3fsP6y"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24" data-page-node-id="hu5WCrA69H7PwEMC1GQpPO"><path d="M4 12h16m0 0-6-6m6 6-6 6" data-page-node-id="94KEhEtlAenrgrzSZ1B7eH"/></symbol>
   <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-migrate" viewBox="0 0 24 24"><path d="M4 8h13m0 0-4-4m4 4-4 4M20 16H7m0 0 4-4m-4 4 4 4"/></symbol>
   <symbol id="i-save" viewBox="0 0 24 24" data-page-node-id="uVAZA2e1JVrFvwQpoxXX5c"><path d="M4 3h13l3 3v15H4z" data-page-node-id="97tDvD78wSQgzkNtUcBQHL"/><path d="M8 3v6h8V3M8 21v-7h8v7" data-page-node-id="JsEDe06ZrE4giKdTvKOwX5"/></symbol>
   <symbol id="i-folder" viewBox="0 0 24 24" data-page-node-id="XMeJY5xwInZdaW8yYo54DU"><path d="M3 6h6l2 2h10v12H3z" data-page-node-id="NjkPxWAUL4qHUVVBReS5Fu"/></symbol>
   <symbol id="i-warn" viewBox="0 0 24 24" data-page-node-id="gdqnu4Ib5lqrA0YF1dCFlj"><path d="M12 3 2 21h20z" data-page-node-id="13eJ51pnH0tu1Zb1FGmUvj"/><path d="M12 9v5m0 3v.5" data-page-node-id="NP2qZBggqMNLR0Ogu0yziH"/></symbol>
@@ -559,6 +561,7 @@
   <div class="more-group-label">快捷操作</div>
   <button class="more-item" type="button" data-act="pwa-install"><svg class="icon"><use href="#i-dashboard"/></svg><span>添加到桌面</span></button>
   <button class="more-item" type="button" data-act="more-sync"><svg class="icon"><use href="#i-cloud"/></svg><span>云同步设置</span></button>
+  <button class="more-item" type="button" data-act="more-migrate"><svg class="icon"><use href="#i-migrate"/></svg><span>数据迁移</span></button>
   <p class="more-foot">RIDE SAFE · STAY WILD</p>
 </div>
 
@@ -567,6 +570,8 @@
 
 <script src="ui.js"></script>
 <script src="store.js"></script>
+<script src="zip-lite.js"></script>
+<script src="migrate.js"></script>
 <script src="cloud.js"></script>
 <script src="wallpaper.js"></script>
 <script src="notes.js"></script>
